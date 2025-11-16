@@ -59,7 +59,7 @@ including the ability to delete dive logs permanently.
    data.
 
 ## Use Case Diagram
-![Use Case Diagram](assets/wireframe/use-case-diagram.png)
+![Use Case Diagram](https://github.com/samehinttech/diving-courses-trips-logbook-project/blob/main/assets/wireframe/use-case-diagram.png)
 
 ---
 
