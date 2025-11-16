@@ -1,24 +1,24 @@
 ## Wireframe Designs
 
-- **Home Page**
+**Home Page**
 ![Wireframe Design - Welcome Page](https://raw.githubusercontent.com/samehinttech/diving-courses-trips-logbook-project/main/assets/wireframe/welcomePage.jpg)
 
-- **About Us**
+**About Us**
 ![Wireframe Design - About Us](https://raw.githubusercontent.com/samehinttech/diving-courses-trips-logbook-project/main/assets/wireframe/AboutUs.jpg)
 
-- **Contact Us**
+**Contact Us**
 ![Wireframe Design - Contact Us](https://raw.githubusercontent.com/samehinttech/diving-courses-trips-logbook-project/main/assets/wireframe/ContactUs.jpg)
 
-- **Create Your Account**
+**Create Your Account**
 ![Wireframe Design - Create Your Account](https://raw.githubusercontent.com/samehinttech/diving-courses-trips-logbook-project/main/assets/wireframe/CreateYourAccount.jpg)
 
-- **Log In**
+**Log In**
 ![Wireframe Design - Log In](https://raw.githubusercontent.com/samehinttech/diving-courses-trips-logbook-project/main/assets/wireframe/LogIn.jpg)
 
-- **Account View**
+**Account View**
 ![Wireframe Design - ActView](https://raw.githubusercontent.com/samehinttech/diving-courses-trips-logbook-project/main/assets/wireframe/ActView.jpg)
 
-- **Dive Log Management**
+**Dive Log Management**
 ![Wireframe Design - Dive Log](https://raw.githubusercontent.com/samehinttech/diving-courses-trips-logbook-project/main/assets/wireframe/DiveLog.jpg)
 
 ## Prototype Design
@@ -26,25 +26,25 @@ The prototype demonstrates the core user flows including guest browsing, user re
 
 The prototype includes:
 
-- **Home Page**
+**Home Page**
 ![Prototype Design](https://raw.githubusercontent.com/samehinttech/diving-courses-trips-logbook-project/main/assets/prototype/home-page.jpeg)
 
-- **About Us**
+**About Us**
 ![About Us](https://raw.githubusercontent.com/samehinttech/diving-courses-trips-logbook-project/main/assets/prototype/about-us.jpeg)
 
-- **Contact Us**
+**Contact Us**
 ![Contact Us](https://raw.githubusercontent.com/samehinttech/diving-courses-trips-logbook-project/main/assets/prototype/contact-us.jpeg)
 
-- **Create Your Account**
+**Create Your Account**
 ![Create Your Account](https://raw.githubusercontent.com/samehinttech/diving-courses-trips-logbook-project/main/assets/prototype/register.jpeg)
 
-- **Log In**
+**Log In**
 ![Log In](https://raw.githubusercontent.com/samehinttech/diving-courses-trips-logbook-project/main/assets/prototype/login-page.jpeg)
 
-- **Account View**
+**Account View**
 ![Account View](https://raw.githubusercontent.com/samehinttech/diving-courses-trips-logbook-project/main/assets/prototype/account-view.jpeg)
 
-- **Dive-Log Management**
+**Dive-Log Management**
 ![Dive Log Management](https://raw.githubusercontent.com/samehinttech/diving-courses-trips-logbook-project/main/assets/prototype/log-adive.jpeg)
 
 ## Domain Design
