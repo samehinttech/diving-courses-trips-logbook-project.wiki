@@ -13,8 +13,6 @@ This Web application is built using Spring Boot and includes the following key d
 - **CSS**: For styling the Web application.
 - **JavaScript**: For client-side scripting and interactivity.
 
-The frontend is designed to be responsive and user-friendly, ensuring a seamless experience across devices.
-
 ## Dependencies (pom.xml examples)
 ```xml
 <!-- Spring Boot Starter Web -->
@@ -47,7 +45,7 @@ The frontend is designed to be responsive and user-friendly, ensuring a seamless
     <groupId>org.springdoc</groupId>
     <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
 </dependency>
-```
+````
 ## API Endpoints (examples)
 ```java
 Path: /api/dive-logs
@@ -59,4 +57,15 @@ Methods: POST
 
 Path: /api/auth/user/login
 Methods: POST
-```
+````
+
+## Swagger
+- API documentation and testing is provided via **Swagger**.  
+- Access the Swagger UI at:  
+  `http://localhost:8080/swagger-ui.html` (for local testing).  
+
+## Notes
+- All backend endpoints require authentication unless explicitly stated.  
+- Ensure that API consumers provide valid JSON requests when creating or updating resources.  
+- For local development, H2 is used as an in-memory/file database; in production, you may switch to a more robust DB.
+
