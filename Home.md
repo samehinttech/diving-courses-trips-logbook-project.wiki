@@ -8,7 +8,6 @@ Welcome to the OceanDive project Wiki! This wiki documents the full design, impl
 - [Execution & Deployment](Execution)
 - [Project Management](ProjectManagement)
 - [Maintainers & Contributors](Team)
-- [Notes](Notes)
 
 ## Project Overview
 - **Purpose:** Educational project for the Internet Technology module at FHNW
