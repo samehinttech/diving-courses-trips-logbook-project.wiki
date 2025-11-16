@@ -15,7 +15,7 @@ This Web application is built using Spring Boot and includes the following key d
 
 The frontend is designed to be responsive and user-friendly, ensuring a seamless experience across devices.
 
-### Dependencies (pom.xml examples)
+## Dependencies (pom.xml examples)
 ```xml
 <!-- Spring Boot Starter Web -->
 <dependency>
@@ -47,3 +47,16 @@ The frontend is designed to be responsive and user-friendly, ensuring a seamless
     <groupId>org.springdoc</groupId>
     <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
 </dependency>
+```
+## API Endpoints (examples)
+```java
+Path: /api/dive-logs
+Methods: GET, POST, PUT, DELETE
+Security: Requires user authentication and ownership validation
+
+Path: /api/auth/user/register
+Methods: POST
+
+Path: /api/auth/user/login
+Methods: POST
+```
