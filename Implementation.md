@@ -1,0 +1,49 @@
+## Backend Technology
+This Web application is built using Spring Boot and includes the following key dependencies:
+
+- **Java 21**: The programming language used for backend development.
+- **H2 Database**: AS file database for development and production.
+- **Spring Boot**: A framework for building Java applications with ease.
+- **Spring Boot Starter Web**: For building web applications, including RESTful services.
+- **Spring Boot Starter Data JPA**: For database access and ORM support.
+- **Spring Boot Starter Security**: For securing the application with authentication and authorization.
+
+## Frontend Technology
+- **Thymeleaf**: A modern server-side Java template engine for web and standalone environments.
+- **CSS**: For styling the Web application.
+- **JavaScript**: For client-side scripting and interactivity.
+
+The frontend is designed to be responsive and user-friendly, ensuring a seamless experience across devices.
+
+### Dependencies (pom.xml examples)
+```xml
+<!-- Spring Boot Starter Web -->
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-web</artifactId>
+</dependency>
+
+<!-- Spring Boot Starter Data JPA -->
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-data-jpa</artifactId>
+</dependency>
+
+<!-- Spring Boot Starter Security -->
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-security</artifactId>
+</dependency>
+
+<!-- H2 Database -->
+<dependency>
+    <groupId>com.h2database</groupId>
+    <artifactId>h2</artifactId>
+    <scope>runtime</scope>
+</dependency>
+
+<!-- Swagger for API documentation -->
+<dependency>
+    <groupId>org.springdoc</groupId>
+    <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+</dependency>
