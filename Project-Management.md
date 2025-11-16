@@ -1,8 +1,8 @@
 ## Roles
 The project is managed by a team of students, each taking on specific roles to ensure smooth development and deployment:
-- **Project Manager**: Iulia Mara Udrea, responsible for overall project coordination, timeline management, and communication with stakeholders.
-- **Backend Developer**: Sameh Ahmed focused on backend development, including API design, database management, and server-side logic.
-- **Frontend Developer**: Iulia Mara Udrea, Mehak Khan, Asim Rasheed, and Sameh Ahmed worked on the frontend, ensuring a responsive and user-friendly interface.
+- **Project Manager**: Iulia Mara Udrea, responsible for overall project coordination, timeline management, communication with stakeholders and Wireframe Design.
+- **Use Cases Design**: Iulia Mara Udrea, Mehak Khan, Asim Rasheed, and Sameh Ahmed.
+- **Backend & Frontend Developer**: Sameh Ahmed focused on backend & frontend development, including API design, database management, server-side and client-side logic.
 - **Project Representative**: Asim Rasheed.
 
 ## Milestones
