@@ -1,4 +1,3 @@
-# Analysis
 ## Scenario
 
 As a team, we designed the website OceanDive that offers dive courses,
