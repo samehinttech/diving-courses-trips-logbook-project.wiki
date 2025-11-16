@@ -1,7 +1,0 @@
-* [Home](Home)
-* [Analysis](Analysis)
-* [Design](Design)
-* [Implementation](Implementation)
-* [Execution & Deployment](Execution)
-* [Project Management](ProjectManagement)
-* [Team](Team)
