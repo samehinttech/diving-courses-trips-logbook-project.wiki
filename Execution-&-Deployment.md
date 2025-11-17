@@ -1,24 +1,27 @@
-## Execution
-### Local Setup
-1- Clone the repository:
+Execution
+## Local Setup
+1. Clone the repository:
 ```bash
 git clone https://github.com/samehinttech/diving-courses-trips-logbook-project.git
 ```
-2- Add your own credentials to the `application.properties` file if needed.
-3- Navigate to the project directory:
+
+2. Navigate to the project directory:
 ```bash
 cd diving-courses-trips-logbook-project
 ```
-4- Build the project using Maven:
+3. Add your own credentials to the `application.properties` file if needed.
+4. Build and run the application using Maven Wrapper:
 ```bash
-mvn clean install
+# On Windows
+.\mvnw spring-boot:run
+
+# On macOS/Linux
+./mvnw spring-boot:run
 ```
-5- Run the application:
-```bash
-mvn spring-boot:run
-```
-6- Access the application in your web browser `http://localhost:8080`.
-7- Swagger UI for API testing, visit `http://localhost:8080/swagger-ui.html`.
+5. Access the application in your web browser at `http://localhost:8080`.
+6. For Swagger UI API testing, visit `http://localhost:8080/swagger-ui.html`.
+
+**Note:** This project uses Maven Wrapper (`mvnw`), so you don't need to install Maven separately.
 
 
 
@@ -45,7 +48,7 @@ The application has been successfully deployed to [Render](https://render.com/),
     - **Start Command**: `java -jar target/*.jar`
     - **Port**: 8080 (fixed port)
     - **Health Check Path**: `api/actuator/health` or `api/health`
-  
+
 - **Deployment configuration** `Dockerfile` (Optional):
 
 ```docker
