@@ -5,8 +5,8 @@ Welcome to the OceanDive project Wiki! This wiki documents the full design, impl
 - [Analysis](Analysis)
 - [Design](Design)
 - [Implementation](Implementation)
-- [Execution & Deployment](Execution)
-- [Project Management](ProjectManagement)
+- [Execution & Deployment](Execution-&-Deployment)
+- [Project Management](Project-Management)
 - [Maintainers & Contributors](Team)
 
 ## Project Overview
