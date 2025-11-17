@@ -5,5 +5,4 @@
 - Asim Rasheed
 
 ## Contributors
-- Charuta Pande
 - Devid Montecchiari
